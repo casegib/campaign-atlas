@@ -479,6 +479,10 @@
       "ZoomSpeed": {
         "Label": "Zoom speed",
         "Title": "Deep-zoom speed — how fast the window zooms between views. Off switches instantly; your operating system’s reduced-motion setting always wins."
+      },
+      "MapMode": {
+        "Label": "Map mode",
+        "Title": "Map mode — Regions draws the sectors; Political draws who holds the planets: faction realms, and contested systems hatched in their holders’ colours. Your own choice; the GM’s and the players’ can differ."
       }
     },
     "Notify": {
@@ -1129,6 +1133,14 @@
       "MissionObjectArt": {
         "Name": "Mission object art folder",
         "Hint": "A folder in your Foundry Data with your own token art for battle-map mission objects, matched by name: Terminal.png, Terminal_Red.png, Crate.png, Crate_Blue.png, Door.png (a bar across the wall, on a square canvas)… Anything missing keeps the painted token. Leave empty to use painted tokens only."
+      },
+      "GalaxyMapMode": {
+        "Choice": {
+          "Political": "Political",
+          "Regions": "Regions"
+        },
+        "Hint": "What the atlas window’s galaxy map draws. Regions draws the sectors. Political draws who holds the planets instead: each faction’s realm round the systems where it holds every planet, and contested systems hatched in their holders’ colours; systems nobody holds are open space. Worked out from the planets you can see, so a player sees a system as contested only once two holders’ planets there are revealed. Per-player.",
+        "Name": "Galaxy map mode"
       }
     },
     "Site": {
@@ -1426,7 +1438,10 @@
         },
         "UnchartedSpace": "Uncharted Space",
         "UnchartedSpaceHint": "This system is not in the atlas — it may have been removed, or it has not been revealed to you yet.",
-        "YesCap": "Yes"
+        "YesCap": "Yes",
+        "Contested": "Contested · held by:",
+        "HeldBy": "Held by:",
+        "UnknownFaction": "Unknown faction"
       },
       "ReadOnlyMapSuffix": "{reason} — this map is read-only.",
       "ReadOnlyViewOfManagerMap": "{reason} — read-only view of the Campaign Manager's map.",
