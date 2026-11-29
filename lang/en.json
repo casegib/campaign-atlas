@@ -350,7 +350,8 @@
         "SeedMustNotBeEmpty": "Seed must not be empty.",
         "SystemCountRange": "System count must be a whole number between 1 and 200.",
         "WidthHeightPositive": "Width and height must be greater than zero."
-      }
+      },
+      "WorldOnlyNote": "Systems made here live only in this Foundry world. For a galaxy the Campaign Manager keeps, and your players can see on the web, use Generate galaxy on the Manager's star map, then import it."
     },
     "Import": {
       "CouldNotReadFile": "Could not read file: {message}",
