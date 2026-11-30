@@ -1465,7 +1465,9 @@
         "EditBanner": "Drag settlements and region labels · draw regions, rivers and routes · place settlements · edit shapes and fields in the panel — every change goes to the Campaign Manager."
       },
       "SurfaceGenerate": {
+        "HeldBy": "New settlements held by",
         "NeverGeneratedNote": "This map has never been generated. Regenerate uses a seed derived from the planet itself; Reroll picks a random one.",
+        "Nobody": "— Nobody —",
         "RegenerateTitle": "Generate with the stored seed",
         "RerollTitle": "Generate a different world",
         "SeedNote": "Regenerate keeps this world’s seed — same landmass, new dials. Reroll draws a different world."
