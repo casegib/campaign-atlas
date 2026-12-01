@@ -895,7 +895,8 @@
         "NoRoute": "The party was not moved: this Campaign Manager does not support party travel yet. Update the Manager.",
         "UnknownSystem": "The party was not moved: the Campaign Manager has no record of this system.",
         "UnknownMarker": "The party was not moved: the Campaign Manager has no record of this marker. Sync it first.",
-        "NotAVessel": "The party can dock only with a vessel marker it is at."
+        "NotAVessel": "The party can dock only with a vessel marker it is at.",
+        "ArrivalContacts": "{count} sensor contact(s) picked up on arrival."
       },
       "SetHere": {
         "Label": "Party is here",
