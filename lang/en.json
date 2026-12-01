@@ -1445,6 +1445,8 @@
         "YesCap": "Yes",
         "Contested": "Contested · held by:",
         "HeldBy": "Held by:",
+        "CityWorld": "City world:",
+        "CityWorldHidden": "hidden from players",
         "UnknownFaction": "Unknown faction"
       },
       "ReadOnlyMapSuffix": "{reason} — this map is read-only.",
@@ -1474,6 +1476,11 @@
         "Nobody": "— Nobody —",
         "RegenerateTitle": "Generate with the stored seed",
         "RerollTitle": "Generate a different world",
+        "RiversFixed": "{type} worlds have no liquid water to run.",
+        "RiversNone": "none",
+        "SeaFixed": "{pct}% (fixed)",
+        "SeaFixedCity": "A city world is built over end to end: no open sea.",
+        "SeaFixedType": "Set by the world type — {type} worlds don’t vary here.",
         "SeedNote": "Regenerate keeps this world’s seed — same landmass, new dials. Reroll draws a different world."
       },
       "Tool": {
