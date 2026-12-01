@@ -563,6 +563,9 @@
         "Belt": "Applying a radius regenerates the scene and re-scatters the field on the new ring. Dragging any rock on the canvas does the same thing.",
         "Default": "Applying a radius regenerates the scene (paths, moons and the belt ring move with it)."
       },
+      "ArtType": {
+        "Ecumenopolis": "Ecumenopolis (city world)"
+      },
       "AsteroidBeltTitle": "Asteroid belt",
       "AutoValue": "Auto — {value}",
       "BeltDensityRow": "Belt · {density}",
