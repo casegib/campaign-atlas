@@ -86,6 +86,13 @@
         "Small": "Small (20 × 16)",
         "Standard": "Standard (28 × 20)"
       },
+      "Time": {
+        "Title": "Time of day: the town’s, or Day, Dusk or Night for this map only",
+        "Town": "Follow town ({time})",
+        "day": "Day",
+        "dusk": "Dusk",
+        "night": "Night"
+      },
       "Vessel": {
         "SectionShown": "Section the vessel view shows",
         "SectionTitle": "Which part of the vessel to stage",
