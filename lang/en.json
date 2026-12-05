@@ -1072,10 +1072,10 @@
       "GalaxyNames": {
         "Choice": {
           "Auto": "Auto — readable at every zoom, on any galaxy",
-          "Default": "Auto up to 250 systems, Map-scaled above",
+          "Default": "Default (Auto)",
           "Scaled": "Map-scaled — every name at map size"
         },
-        "Hint": "How system and sector names are drawn on the atlas window’s galaxy map. Auto draws names at a size you can read at any zoom, always naming the party’s system and the systems with missions, then as many others as fit without overlapping; zoom in for more. Map-scaled draws every name at map size, as before, so names are tiny when zoomed out. The default uses Auto on galaxies of up to 250 systems and Map-scaled on bigger ones, where Auto pans more slowly on integrated graphics. Per-player.",
+        "Hint": "How system and sector names are drawn on the atlas window’s galaxy map. Auto draws names at a size you can read at any zoom, always naming the party’s system and the systems with missions, then as many others as fit without overlapping; zoom in for more. Map-scaled draws every name at map size, as before, so names are tiny when zoomed out. The default is Auto. Per-player.",
         "Name": "Galaxy map names"
       },
       "HeroActorType": {
